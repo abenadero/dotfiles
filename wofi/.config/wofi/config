@@ -1,0 +1,10 @@
+show=drun
+width=440
+height=420
+location=center
+allow_images=true
+image_size=24
+hide_scroll=true
+prompt=Search applications...
+insensitive=true
+no_actions=true

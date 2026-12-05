@@ -1,30 +1,40 @@
-@import url(".config/colors/cybercat-mocha/cybercat-mocha.css");
+@import url("/home/abenadero/.config/colors/cybercat-mocha/cybercat-mocha.css");
+
+* {
+    font-family: "FiraCode Nerd Font";
+    font-size: 13px;
+    font-weight: bold;
+}
 
 window {
-    margin: 0px;
-    border: 2px solid @mauve;
-    border-radius: 8px;
-    background-color: alpha(@base, 0.85);
-}
-
-#input {
-    margin: 8px;
-    padding: 8px;
-
-    border: none;
-    border-radius: 10px;
-
-    background-color: alpha(@lavender, 0.25);
-    color: @text;
-}
-
-#inner-box {
-    margin: 6px;
     background-color: transparent;
+    border: none;
+    box-shadow: none;
 }
 
 #outer-box {
-    margin: 0px;
+    background-color: @base;
+    border: 2px solid @pastel-blue;
+    border-radius: 8px;
+    padding: 14px;
+}
+
+#input {
+    background-color: @surface0;
+    color: @mint;
+    border: 1px solid @pastel-blue;
+    border-radius: 6px;
+    padding: 10px;
+    margin-bottom: 14px;
+    box-shadow: none;
+}
+
+#input:focus {
+    border-color: @neon-mint;
+    box-shadow: none;
+}
+
+#inner-box {
     background-color: transparent;
 }
 
@@ -33,20 +43,30 @@ window {
 }
 
 #entry {
-    padding: 6px;
-    border-radius: 8px;
     background-color: transparent;
+    border-radius: 6px;
+    padding: 10px;
+    margin: 3px 0;
 }
 
 #entry:selected {
-    background-color: alpha(@lavender, 0.65);
+    background-color: @pastel-blue;
 }
 
 #text {
-    color: @teal;
+    color: @mint;
+    margin-left: 10px;
 }
 
 #text:selected {
     color: @base;
+}
+
+#entry:selected #text {
+    color: @base;
+}
+
+#img {
+    margin-right: 8px;
 }
 
