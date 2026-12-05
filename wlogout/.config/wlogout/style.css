@@ -1,52 +1,67 @@
 @import url("../colors/cybercat-mocha/cybercat-mocha.css");
 
 * {
-	background-image: none;
-	box-shadow: none;
+    font-family: "FiraCode Nerd Font";
+    font-size: 14px;
+    font-weight: bold;
+    box-shadow: none;
 }
 
 window {
-	background-color: alpha(black, 0.55);
-	border-radius: 0;
-	border: 0;
+    background-color: alpha(@base, 0.85);
 }
 
 button {
-    border-radius: 8px;
-    text-decoration-color: @text;
-    color: @text;
     background-color: @base;
-    border-style: solid;
-    border-width: 0px;
+    color: @mint;
+
+    border: 2px solid @pastel-blue;
+    border-radius: 8px;
+
+    min-width: 150px;
+    min-height: 150px;
+
+    margin: 8px;
+    padding: 0;
+
     background-repeat: no-repeat;
     background-position: center;
-    background-size: 40%;
-    min-width: 140px;
-    margin: 2px;
-    font-weight: bold;
+    background-size: 48px;
+
+    outline: none;
+
+    transition: all 150ms ease;
 }
 
-button:focus, button:active, button:hover {
-	background-color: @surface1;
-	outline-style: none;
+button:focus,
+button:hover {
+    background-color: @surface0;
+    color: @neon-mint;
+    border-color: @neon-mint;
 }
 
-#lock {
-    background-image: image(url("/usr/share/wlogout/icons/lock.png"), url("/usr/local/share/wlogout/icons/lock.png"));
+button:active {
+    background-color: @surface1;
 }
 
-#logout {
-    background-image: image(url("/usr/share/wlogout/icons/logout.png"), url("/usr/local/share/wlogout/icons/logout.png"));
-}
-
-#suspend {
-    background-image: image(url("/usr/share/wlogout/icons/suspend.png"), url("/usr/local/share/wlogout/icons/suspend.png"));
-}
+/* Icons */
 
 #shutdown {
-    background-image: image(url("/usr/share/wlogout/icons/shutdown.png"), url("/usr/local/share/wlogout/icons/shutdown.png"));
+    background-image: url("/usr/share/wlogout/icons/shutdown.png");
 }
 
 #reboot {
-    background-image: image(url("/usr/share/wlogout/icons/reboot.png"), url("/usr/local/share/wlogout/icons/reboot.png"));
+    background-image: url("/usr/share/wlogout/icons/reboot.png");
+}
+
+#lock {
+    background-image: url("/usr/share/wlogout/icons/lock.png");
+}
+
+#suspend {
+    background-image: url("/usr/share/wlogout/icons/suspend.png");
+}
+
+#logout {
+    background-image: url("/usr/share/wlogout/icons/logout.png");
 }
